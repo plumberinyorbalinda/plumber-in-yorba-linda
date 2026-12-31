@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="plumber-in-yorba-linda"
+version="1.0.0"
+description="Plumber in Yorba Linda — 24/7 emergency plumbing, drain cleaning, water heater repair and leak detection in Yorba Linda, CA. Licensed #1116332, 20+ years. Call (877) 862-1755."
+readme="README.md"
+requires-python=">=3.8"
+[project.urls]
+Homepage="https://plumberinyorbalinda.com/"
+
+[tool.setuptools]
+packages=["plumber_in_yorba_linda"]
